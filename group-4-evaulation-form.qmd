@@ -1,0 +1,62 @@
+---
+title: "Group 4 Evaulation Form"
+author: "Brian Vuong"
+date: 'today'
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    toc-expand: 2
+    toc-location: right
+    number-sections: true
+    number-depth: 3
+    code-link: true
+    code-tools: true
+    code-fold: true
+    code-overflow: wrap
+    code-copy: true
+    embed-resources: true
+    theme: cosmo
+    html-math-method: katex
+editor: visual
+execute:
+  freeze: auto
+  warning: false
+---
+
+# Group Member Evaluation Form
+
+## Group Information
+
+**Group Name/Project:** CEP Group 4 — Wellness Ranch Equine Assisted Therapy
+
+## Member Evaluations
+
+| Member Name  | Grade (%) | MVP |
+|--------------|----------:|:---:|
+| Kevin Bachez |      100% | No  |
+| Alexa Bueno  |      100% | No  |
+| Ron Sabilla  |      100% | No  |
+| Brian Vuong  |      100% | No  |
+
+## Comments on Contributions
+
+# Kevin Bachez
+
+Kevin contributed to analytics and conversion measurement. He focused on validating tracking, defining key performance indicators, establishing reporting methods, and evaluating website, advertising, and donor-outreach performance.
+
+# Alexa Bueno
+
+Alexa contributed to SEO and website optimization. She focused on reviewing search performance, identifying website improvements, supporting technical and local SEO efforts, and improving website visibility and usability.
+
+# Ron Sabilla
+
+Ron contributed to content marketing and donor outreach. He focused on developing donor-oriented messaging, supporting outreach efforts, communicating the organization’s mission, and evaluating engagement.
+
+# Brian Vuong
+
+Brian contributed to Google Ad Grants campaign development and optimization. He focused on advertising readiness, campaign planning, keyword research, ad development, landing-page coordination, and performance monitoring.
+
+# Overall Evaluation
+
+Everyone participated professionally and made valuable contributions to the project. Each member completed their fair share of the work and deserves a perfect evaluation. No MVP was selected because the project’s success resulted from the group’s combined efforts.
